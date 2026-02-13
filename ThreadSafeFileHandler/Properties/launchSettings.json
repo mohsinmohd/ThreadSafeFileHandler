@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ThreadSafeFileHandler": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
